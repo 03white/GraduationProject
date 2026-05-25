@@ -1,0 +1,5 @@
+data/
+cfs/
+.vscode/
+doc/
+__pycache__/
