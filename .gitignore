@@ -3,3 +3,4 @@ cfs/
 .vscode/
 doc/
 __pycache__/
+models/
